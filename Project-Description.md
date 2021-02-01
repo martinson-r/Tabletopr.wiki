@@ -1,4 +1,4 @@
-Tabletopr is a way for players to find tabletop games to participate in, and for hosts to find players for their games.
+Tabletopr is a way for players to find tabletop games to participate in, and for hosts to find players for their games. Users will log into the website and view either the Player or Host section of their accounts. They will be able to host tables, either in-person or virtually, and join games. Joining a game is not automatic. The game's host must approve all applications. Applications will be made easy by a basic form that potential players fill out, rather than free-form messages, which should hopefully keep spam in check. 
 
 * In addition to physical tabletop games and LARPs, Tabletopr encourages a variety of virtual formats such as Zoom, Discord, and Play by Post on popular PbP forums such as MythWeavers and RPOL.
 * Tabletopr does not host games. Tabletopr merely hooks players up with hosts.
