@@ -11,6 +11,8 @@ Here is a list of features planned to be implemented for Tabletopr.
  * user will be able to search for tables to join
    * user will be able to search by game format (ex: in-person tabletop, LARP, Zoom, Discord, Other)
    * user will be able to search by game type (ex: Dungeons & Dragons, Pathfinder)
+   * users will be able to filter by game edition
+   * users will be able to filter by game setting (ex: Forgotten Realms, Eberron)
 
 ## Tables:
  * users will be able to host multiple tables
@@ -40,7 +42,3 @@ Here is a list of features planned to be implemented for Tabletopr.
 ## Bonus: Google Maps API Search
  * table locations of physical tables will be shown on a map. Currently debating this because tables are often hosted at private homes.
  * players can do a proximity search based on their home address or city.
-
-## Bonus: Additional Search Filters
- * users will be able to filter by game edition
- * users will be able to filter by game setting (ex: Forgotten Realms, Eberron)
