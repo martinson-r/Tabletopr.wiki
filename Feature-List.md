@@ -9,6 +9,7 @@ Here is a list of features planned to be implemented for Tabletopr.
 
 ## Authentication restriction:
  * Only hosts can edit the games that they have posted
+ * Only the user who posted a review can edit the review
 
 ## Search:
  * user will be able to search for tables to join
