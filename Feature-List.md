@@ -7,10 +7,6 @@ Here is a list of features planned to be implemented for Tabletopr.
  * users can use a demo login to try the site
  * users can both host and play with a single account
 
-## Authentication restriction:
- * Only hosts can edit the games that they have posted
- * Only the user who posted a review can edit the review
-
 ## Search:
  * user will be able to search for tables to join
    * user will be able to search by game format (ex: in-person tabletop, LARP, Zoom, Discord, Other)
