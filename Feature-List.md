@@ -20,7 +20,7 @@ Here is a list of features planned to be implemented for Tabletopr.
  * users will be able to host multiple tables
  * users will be able to view tables
  * users will be able to join multiple tables
- * tables can be "closed" but will be archived so that potential players can see a host's past games
+ * bonus: tables can be "closed" but will be archived so that potential players can see a host's past games
 
 ## Applying:
  * users will be able to put in an application to join a game via a standard form
@@ -30,16 +30,16 @@ Here is a list of features planned to be implemented for Tabletopr.
 ## Messaging:
  * players and hosts can message each other from their table's page, but only if they belong to the same table.
 
-## Reviews:
- * players can review hosts
- * hosts can review players
-
 ## User Profiles:
  * users can visit their own profile
  * users can visit other users' profiles
  * users can change their password
  * users can change their email address
  * user profiles will display their host and player ratings and reviews
+
+## Bonus: Reviews:
+ * players can review hosts
+ * hosts can review players
 
 ## Bonus: Google Maps API Search
  * table locations of physical tables will be shown on a map. Currently debating this because tables are often hosted at private homes.
