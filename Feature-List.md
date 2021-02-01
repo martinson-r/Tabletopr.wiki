@@ -20,10 +20,15 @@ Here is a list of features planned to be implemented for Tabletopr.
  * users will be able to host multiple tables
  * users will be able to view tables
  * users will be able to join multiple tables
+ * tables can be "closed" but will be archived so that potential players can see a host's past games
 
 ## Applying:
  * users will be able to put in an application to join a game via a standard form
  * hosts will be able to approve or reject users
+ * hosts will be able to remove users from their games
+
+## Messaging:
+ * players and hosts can message each other from their table's page, but only if they belong to the same table.
 
 ## Reviews:
  * players can review hosts
