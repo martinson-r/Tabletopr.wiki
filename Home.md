@@ -2,3 +2,4 @@ Welcome to the Tabletopr wiki!
 
 # [Project Description](https://github.com/martinson-r/Tabletopr/wiki/Project-Description)
 # [Feature List](https://github.com/martinson-r/Tabletopr/wiki/Feature-List)
+# [Database Schema](https://github.com/martinson-r/Tabletopr/wiki/Database-Schema)
