@@ -1,27 +1,27 @@
-# /
+## /
 * The home page.
 
-# /login
+## /login
 * login route
 
-# /logout
+## /logout
 * logout route
 
-# /signup
+## /signup
 * signup route
 
-# /player/:playerid
+## /player/:playerid
 * individual player profile
 
-# /table/:tableid
+## /table/:tableid
 * individual table detail page
 
-# /search
+## /search
 * search results page
 
-# /application/:playerid/:tableid
+## /application/:playerid/:tableid
 * a specific player's application to a specific table. Protected route visible only by table host and player.
 
-# /messages/:playerid
+## /messages/:playerid
 * page listing all conversations and messages
 
