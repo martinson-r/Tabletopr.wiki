@@ -10,6 +10,9 @@
 ## /signup
 * signup route
 
+## /submittable
+* submission form to host a Table
+
 ## /player/:playerid
 * individual player profile
 
