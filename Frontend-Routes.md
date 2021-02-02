@@ -19,7 +19,7 @@
 ## /search
 * search results page
 
-## /application/:playerid/:tableid
+## /application/:tableid/:playerid
 * a specific player's application to a specific table. Protected route visible only by table host and player.
 
 ## /messages/:playerid
