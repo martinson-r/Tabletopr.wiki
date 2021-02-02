@@ -1,5 +1,7 @@
+## Home Page
 ![Home Page](https://i.imgur.com/xJdRekT.png)<br>
-![Log In Modal](https://i.imgur.com/oVpUQ3E.png)<br>
+## Login Modal
+![Login Modal](https://i.imgur.com/oVpUQ3E.png)<br>
 ![Sign Up Modal](https://i.imgur.com/2qBtpKa.png)<br>
 ![My Tables](https://i.imgur.com/Y9nlfhT.png)<br>
 ![Profile Page](https://i.imgur.com/zGkg2EA.png)<br>
