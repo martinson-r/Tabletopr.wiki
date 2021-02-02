@@ -25,6 +25,8 @@
 ## Application Thank You Message
 ![Application Thank You Message](https://i.imgur.com/bmF4Bjm.png)<br>
 ## Messages
+## Host a Table
+![Host a Table](https://i.imgur.com/TEFDIr1.png)
 ![Messages](https://i.imgur.com/obA36k6.png)<br>
 ## New Application Notification
 ![New Application Notification](https://i.imgur.com/xUzkin9.png)<br>
