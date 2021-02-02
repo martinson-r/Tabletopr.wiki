@@ -5,7 +5,7 @@ API routes are not user-facing and should only be used by developers.
 Resources:
 * [Users](#USERS)
 * [Tables](#TABLES)
-* [Reviews](#REVIEWS)
+* [Players](#PLAYERS)
 * [Messages](#MESSAGES)
 <br>
 
@@ -25,16 +25,17 @@ Endpoints for the Tables resource:
 * Retrieve Single Table - `GET /api/tables/:id`
 * Delete Table - `DELETE /api/tables/:id`
 * Edit Table = `PUT /api/tables/:id`
+* Retrieve All Table Reviews - `GET /api/tables/:tableId/reviews`
+* Retrieve Single Table Review - `GET /api/tables/:tableId/reviews/:reviewId`
+* Retrieve All Table Messages - `GET /api/tables/:tableId/messages`
 <br>
 
-## REVIEWS
-Endpoints for the Reviews resource. There are two types of reviews, Player and Table:
-* Retrieve All Player Reviews - `GET /api/reviews/players`
-* Retrieve All Table Reviews - `GET /api/reviews/tables`
-* Retrieve Single Player Review - `GET /api/reviews/players/:id`
-* Retrieve Single Table Review - `GET /api/reviews/tables/:id`
-* Delete Player Review - `DELETE /api/reviews/players/:id`
-* Delete Table Review - `DELETE /api/reviews/table/:id`
-* Edit Player Review = `PUT /api/reviews/players/:id`
-* Edit Table Review = `PUT /api/reviews/tables/:id`
-<br>
+## PLAYERS
+Endpoints for the Players resource:
+* Retrieve All Player Reviews - `GET /api/players/reviews`
+* Retrieve All Reviews for a Single Player - `GET /api/players/:playerid`
+* Retrieve Single Review for a Single Player - `GET /api/players/reviews/:reviewId`
+* Delete Player Review - `DELETE /api/reviews/players/reviews/:reviewId`
+* Edit Player Review = `PUT /api/reviews/players/reviews/:reviewId`
+* Retrieve All Player Messages - `GET /api/players/:playerId/messages`
+* Send a Message to a Specific Player = `POST /api/players/:playerId/:recipientId/messages`
