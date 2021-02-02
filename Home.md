@@ -4,4 +4,3 @@ Welcome to the Tabletopr wiki!
 # [Feature List](https://github.com/martinson-r/Tabletopr/wiki/Feature-List)
 # [Database Schema](https://github.com/martinson-r/Tabletopr/wiki/Database-Schema)
 # [API Documentation] (https://github.com/martinson-r/Tabletopr/wiki/API-Documentation)
-# [Frontend Routes Documentation]
