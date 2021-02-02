@@ -1,1 +1,1 @@
-Database Schema here.
+![Database Schema](https://i.imgur.com/yVyh6EJ.png)
