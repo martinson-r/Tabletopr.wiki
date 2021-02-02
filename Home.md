@@ -5,3 +5,4 @@ Welcome to the Tabletopr wiki!
 # [Technologies](https://github.com/martinson-r/Tabletopr/wiki/Technologies)
 # [Database Schema](https://github.com/martinson-r/Tabletopr/wiki/Database-Schema)
 # [API Documentation](https://github.com/martinson-r/Tabletopr/wiki/API-Documentation)
+# [Wireframes](https://github.com/martinson-r/Tabletopr/wiki/Wireframes)
