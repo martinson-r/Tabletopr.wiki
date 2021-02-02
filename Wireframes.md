@@ -16,8 +16,10 @@
 ![Search By Location](https://i.imgur.com/VtcBgNB.png)<br>
 ## Search Results
 ![Search Results](https://i.imgur.com/uIjwXNJ.png)<br>
-## Game Details
-![Game Details](https://i.imgur.com/3JW1BvJ.png)<br>
+## Game Details (Not Player)
+![Game Details (Not Player)](https://i.imgur.com/3JW1BvJ.png)<br>
+## Game Details (Player)
+![Game Details (Player)](https://i.imgur.com/AT7owm9.png)
 ## Game Application Modal
 ![Game Application Modal](https://i.imgur.com/P1NA8LY.png)<br>
 ## Application Thank You Message
@@ -30,4 +32,7 @@
 ![Application Approval Screen](https://i.imgur.com/7nyLXFA.png)
 ## New Message Screen
 ![New Message Screen](https://i.imgur.com/lAWolrB.png)
-
+## Public Player Profile Page
+![Public Player Profile Page](https://i.imgur.com/ltkSjcg.png)
+## Leave Review
+![Leave Review](https://i.imgur.com/6D1O38w.png)
