@@ -27,7 +27,7 @@
 ## New Application Notification
 ![New Application Notification](https://i.imgur.com/xUzkin9.png)<br>
 ## Application Approval Screen
-![Application Approval Screen](https://i.imgur.com/VIPlmDa.png)
+![Application Approval Screen](https://i.imgur.com/7nyLXFA.png)
 ## New Message Screen
 ![New Message Screen](https://i.imgur.com/lAWolrB.png)
 
