@@ -5,5 +5,6 @@ Welcome to the Tabletopr wiki!
 # [Technologies](https://github.com/martinson-r/Tabletopr/wiki/Technologies)
 # [Database Schema](https://github.com/martinson-r/Tabletopr/wiki/Database-Schema)
 # [API Documentation](https://github.com/martinson-r/Tabletopr/wiki/API-Documentation)
+[Frontend Routes](https://github.com/martinson-r/Tabletopr/wiki/Frontend-Routes)
 # [Wireframes](https://github.com/martinson-r/Tabletopr/wiki/Wireframes)
 # [React Components](https://github.com/martinson-r/Tabletopr/wiki/React-Components)
