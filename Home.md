@@ -6,3 +6,4 @@ Welcome to the Tabletopr wiki!
 # [Database Schema](https://github.com/martinson-r/Tabletopr/wiki/Database-Schema)
 # [API Documentation](https://github.com/martinson-r/Tabletopr/wiki/API-Documentation)
 # [Wireframes](https://github.com/martinson-r/Tabletopr/wiki/Wireframes)
+# [React Components](https://github.com/martinson-r/Tabletopr/wiki/React-Components)
