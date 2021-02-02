@@ -1,14 +1,16 @@
 * Navigation
   * will import LogoutButton
 * Home
-* LoginForm
-* SignupForm
-* LogoutButton
+* Auth
+  * LoginForm
+  * SignupForm
+  * LogoutButton
 * ApplicationForm
-* Search
+* SimpleSearch
+* SearchByLocation
 * SearchResults
 * TableDetail
-* PlayerProfile
+* PlayerDetail
 * Messages
 * MessageForm
-* MessageDetail
+* Reviews
