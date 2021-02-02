@@ -23,5 +23,5 @@
 * a specific player's application to a specific table. Protected route visible only by table host and player.
 
 ## /messages/:playerid
-* page listing all conversations and messages
+* page listing all conversations and messages. Protected route visible only to the player.
 
