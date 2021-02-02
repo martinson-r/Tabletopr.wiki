@@ -6,6 +6,7 @@
   * SignupForm
   * LogoutButton
 * ApplicationForm
+* PlayerApplication
 * SimpleSearch
 * SearchByLocation
 * SearchResults
