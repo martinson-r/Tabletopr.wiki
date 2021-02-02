@@ -7,4 +7,5 @@ These are the technologies that Tabletopr will use.
 * [Express](https://expressjs.com/)
 * [PostgreSQL](https://www.postgresql.org/)
 * [Sequelize ORM](https://sequelize.org/)
+* [ws](https://www.npmjs.com/package/ws)
 * BONUS: [Google Maps API](https://cloud.google.com/maps-platform/)
