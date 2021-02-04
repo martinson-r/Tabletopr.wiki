@@ -23,6 +23,7 @@ Endpoints for the Users resource:
 Endpoints for the Tables resource:
 * Retrieve All Tables - `GET /api/tables`
 * Retrieve Single Table - `GET /api/tables/:id`
+* Retrieve All Tables A Single Player Is In or Hosting - `GET /api/tables/players/:playerId`
 * Delete Table - `DELETE /api/tables/:id`
 * Edit Table = `PUT /api/tables/:id`
 * Retrieve All Table Reviews - `GET /api/tables/:tableId/reviews`
