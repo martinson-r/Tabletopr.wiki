@@ -29,6 +29,8 @@ Endpoints for the Tables resource:
 * Retrieve All Table Reviews - `GET /api/tables/:tableId/reviews`
 * Retrieve Single Table Review - `GET /api/tables/:tableId/reviews/:reviewId`
 * Retrieve All Table Messages - `GET /api/tables/:tableId/messages`
+* View All Applications to a Table - `GET /api/tables/:tableId/applications`
+* View a Specific Player's Application to a Table - `GET api/tables/:tableId/:playerId/application`
 <br>
 
 ## PLAYERS
